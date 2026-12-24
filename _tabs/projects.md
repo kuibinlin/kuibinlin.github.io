@@ -37,14 +37,12 @@ order: 4
 > Daily Quotes <br> [**Daily Quotes**](https://kuibinlin.github.io/daily/)
 {: .prompt-info }
 
-> e-Calligraphy <br> [**e-Calligraphy**](https://kuibinlin.github.io/e-calligraphy/)
+> e-Calligraphy <br> [**e-Calligraphy**](https://kuibinlin.github.io/strokes/)
 {: .prompt-info }
 
 > xizi <br> [**xizi**](https://kuibinlin.github.io/xizi/)
 {: .prompt-info }
 
-> MyDeck <br> [**MyDeck**](https://linsnotes.com/mydeck/) — Flashcards & Challenges with leaderboards
-{: .prompt-info }
 
 
 

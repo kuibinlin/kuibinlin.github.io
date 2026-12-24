@@ -19,7 +19,7 @@ const tools = [
   { icon: 'jupyter', tag: 'jupyter', hint: 'Jupyter', isClickable: false },
   { icon: 'matplotlib', tag: 'matplotlib', hint: 'Matplotlib' },
   { icon: 'numpy', tag: 'numpy', hint: 'Numpy' },
-  { icon: 'pandas', tag: 'pandas', hint: 'Pandas' },
+  { icon: 'pandas', tag: 'pandas', hint: 'Pandas', isClickable: false },
   { icon: 'tensorflow', tag: 'tensorflow', hint: 'Tensorflow', isClickable: false },
   { icon: 'html5', tag: 'html', hint: 'HTML', isClickable: false },
   { icon: 'css3', tag: 'css', hint: 'CSS', isClickable: false },

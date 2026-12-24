@@ -33,9 +33,5 @@ CLAUDE.md
 .claude/
 .agents/
 
-# cloudflare
-worker/node_modules/
-worker/.wrangler/
-
 # other
 .DS_Store
